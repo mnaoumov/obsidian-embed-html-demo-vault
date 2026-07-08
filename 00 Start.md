@@ -5,7 +5,7 @@ This vault demonstrates all features of the [Embed HTML](https://github.com/mnao
 ## Features
 
 1. [[01 Basic Embed]] — Embed an HTML file in a note
-2. [[02 Custom Size]] — Control width and height of embeds
+2. [[02 Custom Size]] — Fixed sizes, auto-fit to content, and CSS min/max control
 3. [[03 Scroll to Element]] — Jump to a specific element by ID
 4. [[04 Extract Element]] — Show only a specific element
 5. [[05 JavaScript]] — HTML files with interactive JavaScript
