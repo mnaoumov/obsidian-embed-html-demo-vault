@@ -1,3 +1,9 @@
+> [!WARNING]
+>
+> This repo is archived and no longer maintained. The corresponding demo vault is maintained directly in [Embed HTML repo](https://github.com/mnaoumov/obsidian-embed-html/).
+
+---
+
 This is an [Obsidian](https://obsidian.md/) vault to demonstrate features of [Embed HTML](https://github.com/mnaoumov/obsidian-embed-html/) plugin.
 
 To start using it:
